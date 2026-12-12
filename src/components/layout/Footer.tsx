@@ -109,15 +109,6 @@ export default function Footer() {
                   info@alphasystemsagency.com
                 </a>
               </li>
-              <li className="mt-3">
-                <a
-                  href="tel:+12148627913"
-                  className="transition-colors hover:text-uv-500 border-b border-yellow-500/60 pb-1"
-                >
-                  (214) 862-7913
-                </a>
-              </li>
-
               <li className="mt-4 text-white/90 leading-[1.375rem]">
                 Consultations by request
               </li>

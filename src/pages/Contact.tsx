@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -58,16 +58,7 @@ export default function Contact() {
               </div>
               <div>
                 <div className="font-semibold mb-1">Email</div>
-                <a href="mailto:agency.alphasystems@gmail.com" className="text-gray-400 hover:text-uv-500 transition-colors">info@alphasystemsagency</a>
-              </div>
-            </div>
-            <div className="flex items-start gap-4">
-              <div className="p-3 rounded-lg bg-uv-500/10">
-                <Phone className="text-uv-500" size={24} />
-              </div>
-              <div>
-                <div className="font-semibold mb-1">Phone</div>
-                <a href="tel:+12148627913" className="text-gray-400 hover:text-uv-500 transition-colors">(214) 862-7913</a>
+                <a href="mailto:agency.alphasystems@gmail.com" className="text-gray-400 hover:text-uv-500 transition-colors">agency.alphasystems@gmail.com</a>
               </div>
             </div>
             <div className="flex items-start gap-4">
