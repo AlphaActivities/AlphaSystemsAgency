@@ -1,0 +1,15 @@
+# Netlify must serve the Vite entry page for these React Router routes.
+# Keep this list in sync with src/App.tsx; leave unknown URLs as real 404s.
+/work  /index.html  200
+/work/aksarben-locksmiths  /index.html  200
+/work/classy-roofs  /index.html  200
+/work/triple-w-rentals  /index.html  200
+/work/rocket-baller  /index.html  200
+/work/centre-dentaire  /index.html  200
+/work/elite-barbershop  /index.html  200
+/work/culture-barbershop  /index.html  200
+/services  /index.html  200
+/insights  /index.html  200
+/team  /index.html  200
+/contact  /index.html  200
+/privacy  /index.html  200
